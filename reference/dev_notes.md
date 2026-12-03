@@ -1,5 +1,9 @@
 # Dev notes
 
+## 2026-12-03 11:00 — Bibliography: Paris, Radical Infrastructure
+- Added `bibliography/paris-2026-radical-infrastructure.md` (UC Press, 2026, open access via Luminos), with threads liberatory-tech, institutions, big-tech-critique.
+- Details checked against the publisher page. Annotation comes from the publisher's description, so it is flagged for review after someone reads the book.
+
 ## 2026-12-03 10:56 — Bibliography: Posada, Platform Extractivism
 - Added `bibliography/posada-2026-platform-extractivism.md` (UC Press, 2026), with threads labor-care, ai, big-tech-critique.
 - Details checked against the publisher page. Annotation comes from the publisher's description, so it is flagged for review after someone reads the book.
