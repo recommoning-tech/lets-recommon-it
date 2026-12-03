@@ -1,5 +1,9 @@
 # Dev notes
 
+## 2026-12-03 10:56 — Bibliography: Posada, Platform Extractivism
+- Added `bibliography/posada-2026-platform-extractivism.md` (UC Press, 2026), with threads labor-care, ai, big-tech-critique.
+- Details checked against the publisher page. Annotation comes from the publisher's description, so it is flagged for review after someone reads the book.
+
 ## 2026-11-17 14:10 — Worksheet replaces contributing guide in the table; project charter filled in
 - Charter worksheet moved to `guides/` (institutions row). It now introduces Every Page Links Out and applies Solution First.
 - Contributing guide moved to root `CONTRIBUTING.md`, off the table; site nav "Contribute" links to it on GitHub.
